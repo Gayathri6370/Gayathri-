@@ -1,0 +1,147 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  line-height: 1.7;
+}
+
+/* Header / Profile */
+header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.profile-card {
+  background: rgba(255,255,255,0.1);
+  padding: 40px;
+  border-radius: 20px;
+  display: inline-block;
+  box-shadow: 0 0 25px rgba(0,0,0,0.6);
+  animation: float 6s ease-in-out infinite;
+}
+
+.profile-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #ffcc70;
+  margin-bottom: 15px;
+}
+
+.profile-card h1 {
+  font-size: 2.5rem;
+  color: #ffcc70;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin: 10px 0 20px;
+}
+
+.btn {
+  text-decoration: none;
+  background: #ffcc70;
+  color: #333;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffaa00;
+  color: white;
+}
+
+/* Floating Animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* Sections */
+section {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  font-size: 2rem;
+  color: #ffcc70;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #ffcc70;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* About */
+.about p {
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+/* Skills */
+.skill-bar {
+  margin: 15px 0;
+}
+
+.skill-bar p {
+  margin-bottom: 5px;
+}
+
+.skill-bar div {
+  background: rgba(255,255,255,0.2);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.skill-bar span {
+  display: block;
+  height: 10px;
+  background: #ffcc70;
+  border-radius: 20px;
+  animation: grow 2s ease;
+}
+
+@keyframes grow {
+  from { width: 0; }
+}
+
+/* Experience & Education */
+ul {
+  list-style: none;
+  margin-left: 0;
+}
+
+ul li {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* Contact */
+.contact a {
+  color: #ffcc70;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.7);
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
